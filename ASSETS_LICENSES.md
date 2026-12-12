@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 262 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 271 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -262,7 +262,16 @@ All 262 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-supercars/vela-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/volta-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/zephyr-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/polyhaven/concrete_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/rock_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/rock_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/sand_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/sand_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/sky_dawn.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_night.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/sky_overcast.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_sunset.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/snow_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
