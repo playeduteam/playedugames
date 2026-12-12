@@ -1,0 +1,36 @@
+{
+  "chase": {
+    "distance": 5.5,
+    "topSpeedPullback": 0.8,
+    "boostPullback": 0.6,
+    "height": 1.5,
+    "lookAtHeight": 1.2,
+    "lookAtAhead": 3.0,
+    "baseFov": 52,
+    "topSpeedFov": 64,
+    "boostFovKick": 6,
+    "posSpringStiffness": 16.0,
+    "yawSpringStiffness": 5.2,
+    "lookAheadLateral": 1.2,
+    "bumpDipMax": 0.065,
+    "speedShakeDeg": 0.03,
+    "collisionRadius": 0.45
+  },
+  "farChase": {
+    "distance": 8.5,
+    "height": 2.4,
+    "lookAtHeight": 1.2,
+    "lookAtAhead": 4.0,
+    "baseFov": 54
+  },
+  "bumper": {
+    "forwardOffset": 2.35,
+    "height": 0.55,
+    "fovOffset": 6
+  },
+  "hood": {
+    "forwardOffset": 0.45,
+    "height": 1.15,
+    "fovOffset": 2
+  }
+}
