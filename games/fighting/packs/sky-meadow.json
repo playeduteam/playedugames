@@ -1,0 +1,16 @@
+{
+  "id": "sky-meadow",
+  "name": "Sky Meadow",
+  "skyTop": "#60a5fa",
+  "skyBottom": "#fef3c7",
+  "accent": "#10b981",
+  "platforms": [
+    { "x": -310, "y": 145, "w": 620, "h": 38, "solid": true, "color": "#78350f", "topColor": "#22c55e" },
+    { "x": -280, "y": 30, "w": 150, "h": 16, "solid": false, "color": "#92400e", "topColor": "#4ade80" },
+    { "x": 130, "y": 30, "w": 150, "h": 16, "solid": false, "color": "#92400e", "topColor": "#4ade80" },
+    { "x": -80, "y": -80, "w": 160, "h": 16, "solid": false, "color": "#92400e", "topColor": "#facc15" }
+  ],
+  "springs": [
+    { "x": 0, "y": 139 }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rooftop-gym",
+  "name": "Rooftop Gym",
+  "skyTop": "#38bdf8",
+  "skyBottom": "#e0f2fe",
+  "accent": "#2563eb",
+  "platforms": [
+    { "x": -340, "y": 140, "w": 680, "h": 34, "solid": true, "color": "#334155", "topColor": "#fbbf24" },
+    { "x": -250, "y": 20, "w": 170, "h": 16, "solid": false, "color": "#475569", "topColor": "#38bdf8" },
+    { "x": 80, "y": 20, "w": 170, "h": 16, "solid": false, "color": "#475569", "topColor": "#38bdf8" },
+    { "x": -95, "y": -95, "w": 190, "h": 16, "solid": false, "color": "#475569", "topColor": "#ec4899" }
+  ],
+  "springs": [
+    { "x": -290, "y": 134 },
+    { "x": 290, "y": 134 }
+  ]
+}
