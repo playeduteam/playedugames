@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 271 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 288 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -31,6 +31,20 @@ All 271 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `platformer/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `racing/decoration-forest.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `racing/decoration-tents.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/alpine-pass.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/apex-stadium.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/coastal-cliffs.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/desert-canyon.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/grand-sweepers.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/hairpin-valley.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/harbor-circuit.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/metro-street.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/night-forest.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/summit-switchbacks.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/sunshine-boardwalk.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/tarmac-airfield.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/timber-frost.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `racing/previews/volcano-ridge.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `racing/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `racing/track-finish.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `racing/vehicle-truck-green.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
@@ -257,8 +271,11 @@ All 271 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-supercars/halcyon-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/kestrel-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/nova-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/playedu-supercars/ridge-rally.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/solis-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/playedu-supercars/spark-gti.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/strata-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/playedu-supercars/vanguard-v8.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/vela-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/volta-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/zephyr-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
