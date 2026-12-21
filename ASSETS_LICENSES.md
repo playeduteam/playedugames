@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 288 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 356 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -12,6 +12,9 @@ All 288 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `city/pavement-fountain.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `city/road-straight-lightposts.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `city/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `draco/draco_decoder.js` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `draco/draco_decoder.wasm` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `draco/draco_wasm_wrapper.js` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `fps/blaster-repeater.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `fps/blaster.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `fps/cloud.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
@@ -105,6 +108,68 @@ All 288 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-nature/campfire_planks.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/campfire_stones.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/canoe.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockCave_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockCave_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockDiagonal_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockDiagonal_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockHalf_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockHalf_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockQuarter_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockQuarter_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlopeHalfWalls_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlopeHalfWalls_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlopeWalls_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlopeWalls_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlope_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_blockSlope_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_block_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_block_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_large_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/cliff_large_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bush.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bushDetailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bushLarge.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bushLargeTriangle.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bushSmall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/plant_bushTriangle.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeA.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeB.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeC.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeD.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeE.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_largeF.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_tallA.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/rock_tallB.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_detailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_detailed_dark.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_detailed_fall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_fat.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_fat_darkh.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_fat_fall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_oak.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_oak_dark.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_oak_fall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_palmBend.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_palmShort.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_palmTall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineDefaultA.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineDefaultB.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundA.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundB.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundC.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundD.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundE.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineRoundF.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallA.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallA_detailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallB.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallB_detailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallC.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallC_detailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallD.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_pineTallD_detailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_plateau.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/tree_plateau_dark.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-particles/PNG (Black background)/Rotated/flame_05_rotated.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-particles/PNG (Black background)/Rotated/flame_06_rotated.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-particles/PNG (Black background)/Rotated/muzzle_01_rotated.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
@@ -292,3 +357,6 @@ All 288 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
+| `vendor/real-cars/ferrari.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/real-cars/pmndrs-chassis.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/real-cars/pmndrs-wheel.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
