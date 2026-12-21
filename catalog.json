@@ -5,9 +5,9 @@
     {
       "id": "racing",
       "name": "Racing",
-      "version": "4.0.0",
-      "hook": "Race down six circuits with your class, and every fork in the road is a question.",
-      "description": "3D supercar circuit racer with 9 sculpted original supercars across 3 classes, 6 tracks, 6 power-ups, Grand Prix / Single Race / Time Trial modes, car-to-car collisions, and in-world gantry questions.",
+      "version": "5.0.0",
+      "hook": "Race F1-scale 3D circuits against classmates, sabotage rivals with Banana Peels & Ink Blasters, and pick answer lanes at speed.",
+      "description": "3D F1-scale circuit racer with 12 supercars, 14 tracks with 3D hills & turbo pads, live classroom multiplayer presence, Mario Kart-style item boxes & sabotage, and wide straightaway gantry questions.",
       "category": "racing",
       "audience": ["competitive", "social"],
       "playstyle": "versus",
