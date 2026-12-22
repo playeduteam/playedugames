@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 501 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -60,6 +60,30 @@ All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `textures/grass_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/grass_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/sky_day.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-c.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-d.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-e.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-f.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-g.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-h.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-skyscraper-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-skyscraper-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-skyscraper-c.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-skyscraper-d.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/building-skyscraper-e.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/detail-awning-wide.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/detail-parasol-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/detail-parasol-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-city-commercial/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/arcade-machine.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/character-gamer.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/claw-machine.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/dance-machine.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/prize-wheel.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-arcade/vending-machine.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-mini-arena/banner.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-mini-arena/block.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-mini-arena/border-corner.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
@@ -83,6 +107,40 @@ All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-mini-arena/weapon-rack.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-mini-arena/weapon-spear.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-mini-arena/weapon-sword.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-c.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-d.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-e.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-female-f.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-c.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-d.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-e.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/character-male-f.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-characters/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/bowl-corner-inner.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/bowl-corner-outer.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/bowl-side.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/character-skate-boy.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/character-skate-girl.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/floor-concrete.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/floor-wood.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/half-pipe.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/obstacle-box.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/obstacle-end.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/obstacle-middle.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/pallet.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/rail-curve.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/rail-high.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/rail-low.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/rail-slope.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/skateboard.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/steps.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/structure-platform.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/structure-wood.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-mini-skate/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/bed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/bed_floor.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/bridge_center_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
@@ -126,6 +184,9 @@ All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-nature/cliff_block_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/cliff_large_rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/cliff_large_stone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/mushroom_red.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/mushroom_redGroup.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-nature/mushroom_redTall.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/plant_bush.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/plant_bushDetailed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-nature/plant_bushLarge.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
@@ -282,6 +343,39 @@ All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-racing/pitsOfficeCorner.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-racing/pitsOfficeRoof.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-racing/pylon.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-awning-wide.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-barrier-strong-type-a.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-barrier-strong-type-b.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-bench.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-dumpster-closed.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/detail-light-double.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/concrete.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/metal.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/metal_wall.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/planks.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/roof.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/signs.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-retro-urban/Textures/wall.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/castle/flag-banner-long.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/castle/flag-pennant.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/castle/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/city-roads/construction-barrier.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/city-roads/construction-cone.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/city-roads/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/food/donut-sprinkles.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/food/donut.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/food/soda-bottle.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/food/soda-can.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/food/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/minigolf/ball-blue.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/minigolf/ball-green.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/minigolf/ball-red.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/minigolf/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/platformer/bomb.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/platformer/spring.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/platformer/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/space-station/pipe-ring-colored.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
+| `vendor/kenney-tag-props/space-station/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-tower-defense/detail-crystal-large.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-tower-defense/detail-crystal.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-tower-defense/detail-dirt-large.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
@@ -385,28 +479,22 @@ All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-supercars/vela-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/volta-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/zephyr-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-tag/beach-ball.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/bounce-mushroom.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/gadget-pod.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/glow-tail.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/hide-bush.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/ice-cube.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/lookout-tower.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/rooftop-wall.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/skate-ramp.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/sky-bridge.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/skyline-tower.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/soda-bomb.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/speed-ring.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/tag-runner.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/trampoline-pad.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-tag/warp-portal.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/polyhaven/concrete_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/plaza_brick_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/plaza_brick_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/plaza_brick_rough.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/rock_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/rock_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/rooftop_concrete_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/rooftop_concrete_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/rooftop_concrete_rough.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sand_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sand_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/skate_wood_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/skate_wood_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/skate_wood_rough.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_dawn.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
+| `vendor/polyhaven/sky_golden_park.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_night.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_overcast.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/sky_sunset.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
