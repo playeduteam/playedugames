@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 384 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 397 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -334,6 +334,8 @@ All 384 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-tower-defense/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/bounce-pad.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/bumper-pillar.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/cannon-launcher.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/collectible-star.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/conveyor-deck.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/course-deck.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/course-ramp.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
@@ -341,6 +343,9 @@ All 384 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-party/door-panel.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/face-visor.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/finish-arch.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-donut.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-star-ball.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-watermelon.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/golden-crown.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/hat-chef.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/hat-crown.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
@@ -352,14 +357,22 @@ All 384 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-party/hat-wizard.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/hex-tile.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/hot-air-balloon.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/inflatable-wall.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/jumbotron-screen.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/match-tile.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/party-mascot.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/pendulum-hammer.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/pie-wedge.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/piston-pusher.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/podium-stage.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/rolling-boulder.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/seesaw-plank.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/stadium-arch.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/stadium-ring.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/stylized-cloud.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-party/sweeper-bar.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/triangular-bumper.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-party/turnstile-gate.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/playedu-supercars/apex-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/halcyon-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/kestrel-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |

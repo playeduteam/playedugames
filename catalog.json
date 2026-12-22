@@ -34,9 +34,9 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "2.0.0",
-      "hook": "Sprint, dive, and shove classmates across 5 Blunderdome party rounds — smash the right answer doors, survive Hexa-Drop, and grab the Golden Crown.",
-      "description": "5-round 3D party gauntlet (Door Dash, Hexa-Drop, Tilt & Tumble, Slime Ascent, Crown Summit Finale) with 12 costumes, 8 3D hats, live classmate pushing, Chromebook-friendly controls, and questions built into every minigame.",
+      "version": "2.1.0",
+      "hook": "Waddle, dive, and shove classmates across 8 Fall Guys-style party rounds — smash answer doors, dodge giant donuts, survive Perfect Match, and grab the Crown!",
+      "description": "8-round 3D party gauntlet (Door Dash, Hexa-Drop, Jump Showdown, Perfect Match, Tilt & Tumble, Fruit Chute, Slime Ascent, Crown Finale) with chunky bean mascots, stars, pushing, and 3D questions.",
       "category": "party",
       "audience": ["social", "competitive"],
       "playstyle": "versus",
