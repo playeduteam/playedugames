@@ -59,6 +59,35 @@
       "performanceTier": "low",
       "orientation": "landscape",
       "inputs": ["keyboard", "mouse", "touch"]
+    },
+    {
+      "id": "tag",
+      "name": "Tag",
+      "version": "1.0.0",
+      "hook": "Dash across a sunset rooftop skate park in 3 wild tag modes — steal glowing tails, pass fizz-bombs, shatter frozen classmates, and unlock silly gadgets!",
+      "description": "3-level 3D rooftop playground tag with Glow-Tail Snatch, Fizz-Bomb Pass, and Freeze-Pop Rescue, random Chaos Roulette events, trampolines, warp portals, and Gadget Pod questions.",
+      "category": "party",
+      "audience": ["social", "competitive"],
+      "playstyle": "versus",
+      "sessionFeel": "frantic",
+      "contact": "cartoon-combat",
+      "questionPatterns": ["targets", "economy"],
+      "maxPlayers": 8,
+      "supportsBots": true,
+      "supportsGhosts": false,
+      "skillWeight": 0.55,
+      "difficulties": [
+        { "id": "easy", "label": "Easy", "multiplier": 1.0, "priorPar": 110, "priorSpread": 26, "maxPlausibleValue": 500, "respawnDelaySec": 0.9, "costNote": "2.6s clown-shoes slowdown" },
+        { "id": "normal", "label": "Normal", "multiplier": 1.15, "priorPar": 100, "priorSpread": 30, "maxPlausibleValue": 540, "respawnDelaySec": 1.4, "costNote": "3.4s clown-shoes slowdown" },
+        { "id": "hard", "label": "Hard", "multiplier": 1.3, "priorPar": 92, "priorSpread": 34, "maxPlausibleValue": 580, "respawnDelaySec": 2.1, "costNote": "4.2s clown-shoes slowdown" },
+        { "id": "extreme", "label": "Extreme", "multiplier": 1.5, "priorPar": 84, "priorSpread": 38, "maxPlausibleValue": 640, "respawnDelaySec": 3.0, "costNote": "5.0s clown-shoes slowdown" }
+      ],
+      "contentPacks": [],
+      "thumbnail": "/games/tag/thumb.png",
+      "entry": "/games/tag/index.html",
+      "performanceTier": "low",
+      "orientation": "landscape",
+      "inputs": ["keyboard", "mouse", "touch"]
     }
   ]
 }

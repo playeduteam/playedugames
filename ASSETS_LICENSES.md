@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 397 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 413 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
 
 | Asset Path | Source URL | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -385,6 +385,22 @@ All 397 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/playedu-supercars/vela-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/volta-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
 | `vendor/playedu-supercars/zephyr-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/playedu-tag/beach-ball.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/bounce-mushroom.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/gadget-pod.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/glow-tail.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/hide-bush.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/ice-cube.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/lookout-tower.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/rooftop-wall.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/skate-ramp.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/sky-bridge.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/skyline-tower.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/soda-bomb.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/speed-ring.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/tag-runner.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/trampoline-pad.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `vendor/playedu-tag/warp-portal.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
 | `vendor/polyhaven/concrete_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/rock_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/rock_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
