@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 495 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -20,6 +20,14 @@ All 495 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fps/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-high.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-low.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/hexa-drop.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/jump-showdown.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/perfect-match.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/slime-ascent.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `obstacle-race/previews/tilt-tumble.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `platformer/block-coin.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
 | `platformer/character.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
 | `platformer/cloud.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
@@ -31,26 +39,27 @@ All 495 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `platformer/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
 | `racing/decoration-forest.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/decoration-tents.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
-| `racing/previews/alpine-pass.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/apex-stadium.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/coastal-cliffs.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/desert-canyon.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/grand-sweepers.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/hairpin-valley.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/harbor-circuit.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/metro-street.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/night-forest.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/summit-switchbacks.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/sunshine-boardwalk.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/tarmac-airfield.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/timber-frost.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
-| `racing/previews/volcano-ridge.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/cactus-canyon.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/candy-land.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/castle-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/coral-cove.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/lava-mountain.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/moon-base.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/mushroom-woods.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/neon-city.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/snowy-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/sunny-meadow.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `racing/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/track-finish.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/vehicle-truck-green.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/vehicle-truck-purple.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/vehicle-truck-red.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `racing/vehicle-truck-yellow.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `tag/previews/coins.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `tag/previews/crown.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `tag/previews/freeze.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `tag/previews/potato.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `tag/previews/slime.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `textures/asphalt_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/asphalt_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/asphalt_rough.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |

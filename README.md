@@ -6,9 +6,9 @@ Built games and CC0 assets for [PlayEDU](https://playedu.us), a classroom review
 
 | Game | Version | Players |
 | :--- | :--- | :--- |
-| **Racing**: 14 circuits, answer by steering into a lane | 5.1.0 | up to 8 |
-| **Obstacle Race**: eight party rounds with answers as doors, tiles and bridges | 2.2.0 | up to 8 |
-| **Tag**: rooftop tag in three modes, with answer pods for gadgets | 1.1.0 | up to 8 |
+| **Racing**: ten twisty maps, answer by driving through the right gate | 6.0.0 | up to 8 |
+| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.0.0 | up to 8 |
+| **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.0.0 | up to 8 |
 
 Bots fill empty seats. `catalog.json` lists what students can pick. The other folders in `games/` are unfinished and not in the catalog.
 
