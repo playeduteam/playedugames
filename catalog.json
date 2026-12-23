@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:25:00Z",
+  "updatedAt": "2026-12-22T00:00:00Z",
   "games": [
     {
       "id": "racing",
       "name": "Racing",
-      "version": "5.0.0",
-      "hook": "Race F1-scale 3D circuits against classmates, sabotage rivals with Banana Peels & Ink Blasters, and pick answer lanes at speed.",
-      "description": "3D F1-scale circuit racer with 12 supercars, 14 tracks with 3D hills & turbo pads, live classroom multiplayer presence, Mario Kart-style item boxes & sabotage, and wide straightaway gantry questions.",
+      "version": "5.1.0",
+      "hook": "Race 14 circuits against your class. Steer into the lane with the right answer at full speed, then use item boxes to slow rivals down.",
+      "description": "3D circuit racing with 12 cars, 14 tracks, item boxes and live classmates on the road. Questions arrive on long straights: each lane is an answer, and the right one gives a speed boost.",
       "category": "racing",
       "audience": ["competitive", "social"],
       "playstyle": "versus",
@@ -34,9 +34,9 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "2.1.0",
-      "hook": "Waddle, dive, and shove classmates across 8 Fall Guys-style party rounds — smash answer doors, dodge giant donuts, survive Perfect Match, and grab the Crown!",
-      "description": "8-round 3D party gauntlet (Door Dash, Hexa-Drop, Jump Showdown, Perfect Match, Tilt & Tumble, Fruit Chute, Slime Ascent, Crown Finale) with chunky bean mascots, stars, pushing, and 3D questions.",
+      "version": "2.2.0",
+      "hook": "Eight party rounds with your whole class. Smash the door with the right answer, dodge hammers and giant fruit, and grab the crown.",
+      "description": "8-round 3D obstacle show: Door Dash, Hexa-Drop, Jump Showdown, Perfect Match, Tilt & Tumble, Fruit Chute, Slime Ascent and Crown Finale. Every door, tile and bridge is an answer.",
       "category": "party",
       "audience": ["social", "competitive"],
       "playstyle": "versus",
@@ -63,9 +63,9 @@
     {
       "id": "tag",
       "name": "Tag",
-      "version": "1.0.0",
-      "hook": "Dash across a sunset rooftop skate park in 3 wild tag modes — steal glowing tails, pass fizz-bombs, shatter frozen classmates, and unlock silly gadgets!",
-      "description": "3-level 3D rooftop playground tag with Glow-Tail Snatch, Fizz-Bomb Pass, and Freeze-Pop Rescue, random Chaos Roulette events, trampolines, warp portals, and Gadget Pod questions.",
+      "version": "1.1.0",
+      "hook": "Rooftop tag in three modes: steal tails, pass the fizz-bomb, or thaw frozen teammates. Run to the pod with the right answer to win a gadget.",
+      "description": "3D rooftop tag with Tail Snatch, Fizz-Bomb and Freeze-Pop. Ramps, trampolines and warp portals to escape on, surprise events, and answer pods that hand out gadgets.",
       "category": "party",
       "audience": ["social", "competitive"],
       "playstyle": "versus",

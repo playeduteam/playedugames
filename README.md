@@ -1,18 +1,39 @@
-# PlayEDU Games (`playedugames`)
+# PlayEDU Games
 
-Official public game library for [PlayEDU](https://github.com/playeduteam/playedu), built on **SDK v2** (`@platform/game-sdk`) and **@playedu/game-kit**.
+Built games and CC0 assets for [PlayEDU](https://playedu.us), a classroom review platform. The site can load them from here through jsDelivr, always pinned to a commit or tag.
 
-## Shipped Original Games (v2.0.0)
-1. **Racing** — 3D mountain rally racer (up to 8 players, 4 tracks, road-fork inline questions, ghosts & bots)
-2. **Fighting** — 2D cartoon platform brawler (2–4 players, 6 original fighters, Super Meter inline questions)
-3. **Mini Golf** — Simultaneous putting across 4 courses with translucent classmate ghosts and answer cups
-4. **Obstacle Race** — 3D party gauntlet (up to 8 players, spinning sweeper bars, answer doors)
-5. **Survivors** — Top-down beekeeper auto-battler (answer honey jars upgrade your bee swarm)
-6. **Water Balloon Fight** — 4v4 top-down park splash arena (answer ammo crates reload balloons)
-7. **Tower Defense** — Beach sandcastle defense vs crabs (answer questions to supercharge towers)
-8. **Penalty Shootout** — 1v1 simultaneous-pick soccer shootout (scoreboard questions unlock Power Shots)
+## Games
 
-## Licensing & Safety
-- **100% Original IP + CC0 1.0 Public Domain assets only** — see [ASSETS_LICENSES.md](./ASSETS_LICENSES.md).
-- Run `node scripts/verify-licenses.mjs ./assets ./ASSETS_LICENSES.md` to verify every bundled asset is accounted for.
-- Zero free-text chat, zero ads, zero tracking, K-12 safe cartoon visuals.
+| Game | Version | Players |
+| :--- | :--- | :--- |
+| **Racing**: 14 circuits, answer by steering into a lane | 5.1.0 | up to 8 |
+| **Obstacle Race**: eight party rounds with answers as doors, tiles and bridges | 2.2.0 | up to 8 |
+| **Tag**: rooftop tag in three modes, with answer pods for gadgets | 1.1.0 | up to 8 |
+
+Bots fill empty seats. `catalog.json` lists what students can pick. The other folders in `games/` are unfinished and not in the catalog.
+
+## Layout
+
+```
+catalog.json          what the site offers
+games/<id>/           index.html, game.js, thumb.png
+assets/               models and textures, shared by all games
+ASSETS_LICENSES.md    origin and license of every asset
+```
+
+Game scripts load assets from `../../assets/`, so serve this repository from its root:
+
+```bash
+npx serve .
+```
+
+Then open `/games/racing/`. Alone, a game asks its built-in practice questions. In a class it only shows the teacher's.
+
+## Rules for every game
+
+- Runs in an iframe with `sandbox="allow-scripts"`, without access to the site around it.
+- Never knows the right answer before the student has answered. The server gives every point.
+- No chat, ads or tracking.
+- Every asset is CC0 and listed in [ASSETS_LICENSES.md](ASSETS_LICENSES.md).
+
+The files here are generated from the private PlayEDU repository. Changes made by hand are overwritten by the next build.

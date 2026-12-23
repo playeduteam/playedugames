@@ -1,59 +1,56 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 501 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verify-licenses.mjs`).
+All 495 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
-| Asset Path | Source URL | Author | License |
+| Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
-| `city/building-small-a.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/building-small-b.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/building-small-c.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/building-small-d.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/grass-trees-tall.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/pavement-fountain.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/road-straight-lightposts.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `city/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `draco/draco_decoder.js` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `draco/draco_decoder.wasm` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `draco/draco_wasm_wrapper.js` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/blaster-repeater.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/blaster.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/cloud.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/enemy-flying.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/platform-large-grass.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/wall-high.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `fps/wall-low.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/block-coin.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/character.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/cloud.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/coin.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/flag.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/platform-falling.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/platform-large.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/platform-medium.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `platformer/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/decoration-forest.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/decoration-tents.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/alpine-pass.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/apex-stadium.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/coastal-cliffs.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/desert-canyon.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/grand-sweepers.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/hairpin-valley.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/harbor-circuit.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/metro-street.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/night-forest.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/summit-switchbacks.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/sunshine-boardwalk.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/tarmac-airfield.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/timber-frost.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/previews/volcano-ridge.jpg` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/Textures/colormap.png` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/track-finish.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/vehicle-truck-green.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/vehicle-truck-purple.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/vehicle-truck-red.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `racing/vehicle-truck-yellow.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
+| `city/building-small-a.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/building-small-b.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/building-small-c.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/building-small-d.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/grass-trees-tall.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/pavement-fountain.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/road-straight-lightposts.glb` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `city/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-City-Builder | Kenney | CC0 1.0 Universal |
+| `fps/blaster-repeater.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/blaster.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/cloud.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/enemy-flying.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/platform-large-grass.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/wall-high.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fps/wall-low.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `platformer/block-coin.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/character.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/cloud.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/coin.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/flag.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/platform-falling.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/platform-large.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/platform-medium.glb` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `platformer/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-3D-Platformer | Kenney | CC0 1.0 Universal |
+| `racing/decoration-forest.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/decoration-tents.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/previews/alpine-pass.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/apex-stadium.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/coastal-cliffs.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/desert-canyon.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/grand-sweepers.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/hairpin-valley.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/harbor-circuit.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/metro-street.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/night-forest.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/summit-switchbacks.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/sunshine-boardwalk.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/tarmac-airfield.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/timber-frost.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/previews/volcano-ridge.jpg` | Rendered from the game by scripts/validate-tracks.mjs | PlayEDU | CC0 1.0 Universal |
+| `racing/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/track-finish.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/vehicle-truck-green.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/vehicle-truck-purple.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/vehicle-truck-red.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
+| `racing/vehicle-truck-yellow.glb` | https://github.com/KenneyNL/Starter-Kit-Racing | Kenney | CC0 1.0 Universal |
 | `textures/asphalt_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/asphalt_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `textures/asphalt_rough.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
@@ -426,59 +423,59 @@ All 501 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/kenney-tower-defense/snow-tile-rock.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-tower-defense/snow-tile-slope.glb` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
 | `vendor/kenney-tower-defense/Textures/colormap.png` | https://github.com/shorepine/kenney | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/bounce-pad.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/bumper-pillar.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/cannon-launcher.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/collectible-star.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/conveyor-deck.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/course-deck.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/course-ramp.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/door-frame.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/door-panel.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/face-visor.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/finish-arch.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/giant-donut.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/giant-star-ball.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/giant-watermelon.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/golden-crown.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-chef.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-crown.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-ears.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-halo.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-propeller.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-viking.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-visor.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hat-wizard.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hex-tile.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/hot-air-balloon.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/inflatable-wall.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/jumbotron-screen.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/match-tile.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/party-mascot.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/pendulum-hammer.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/pie-wedge.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/piston-pusher.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/podium-stage.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/rolling-boulder.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/seesaw-plank.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/stadium-arch.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/stadium-ring.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/stylized-cloud.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/sweeper-bar.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/triangular-bumper.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-party/turnstile-gate.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/playedu-supercars/apex-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/halcyon-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/kestrel-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/nova-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/ridge-rally.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/solis-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/spark-gti.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/strata-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/vanguard-v8.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/vela-gt.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/volta-rs.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
-| `vendor/playedu-supercars/zephyr-x.glb` | https://github.com/playeduteam/playedugames | PlayEDU (Procedural Loft) | CC0 1.0 Universal |
+| `vendor/playedu-party/bounce-pad.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/bumper-pillar.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/cannon-launcher.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/collectible-star.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/conveyor-deck.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/course-deck.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/course-ramp.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/door-frame.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/door-panel.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/face-visor.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/finish-arch.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-donut.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-star-ball.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/giant-watermelon.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/golden-crown.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-chef.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-crown.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-ears.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-halo.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-propeller.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-viking.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-visor.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hat-wizard.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hex-tile.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/hot-air-balloon.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/inflatable-wall.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/jumbotron-screen.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/match-tile.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/party-mascot.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/pendulum-hammer.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/pie-wedge.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/piston-pusher.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/podium-stage.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/rolling-boulder.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/seesaw-plank.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/stadium-arch.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/stadium-ring.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/stylized-cloud.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/sweeper-bar.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/triangular-bumper.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-party/turnstile-gate.glb` | Generated by scripts/generate-party-assets.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/apex-gt.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/halcyon-x.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/kestrel-rs.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/nova-x.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/ridge-rally.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/solis-gt.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/spark-gti.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/strata-rs.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/vanguard-v8.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/vela-gt.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/volta-rs.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
+| `vendor/playedu-supercars/zephyr-x.glb` | Generated by scripts/generate-supercars.mjs | PlayEDU | CC0 1.0 Universal |
 | `vendor/polyhaven/concrete_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/plaza_brick_diff.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/polyhaven/plaza_brick_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
@@ -502,6 +499,3 @@ All 501 bundled assets are CC0 1.0 Public Domain. Verified by CI (`scripts/verif
 | `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
-| `vendor/real-cars/ferrari.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/real-cars/pmndrs-chassis.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
-| `vendor/real-cars/pmndrs-wheel.glb` | https://kenney.nl/assets | Kenney | CC0 1.0 Universal |
