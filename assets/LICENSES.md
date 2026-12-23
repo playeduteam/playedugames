@@ -20,6 +20,8 @@ All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fps/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-high.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-low.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fakers/previews/map.jpg` | Rendered from the game, which draws everything in code | PlayEDU | CC0 1.0 Universal |
+| `fakers/previews/museum.jpg` | Rendered from the game, which draws everything in code | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
