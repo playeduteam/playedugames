@@ -105,7 +105,7 @@
       "supportsBots": true,
       "supportsGhosts": false,
       "skillWeight": 0,
-      "difficulties": [{ "id": "normal", "label": "Normal", "multiplier": 1.0 }],
+      "difficulties": [{ "id": "normal", "label": "Normal", "multiplier": 1.0, "priorPar": 100, "priorSpread": 35, "maxPlausibleValue": 500 }],
       "contentPacks": [],
       "thumbnail": "/games/fakers/thumb.png",
       "entry": "/games/fakers/index.html",
