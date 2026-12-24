@@ -6,10 +6,10 @@ Built games and CC0 assets for [PlayEDU](https://playedu.page), a classroom revi
 
 | Game | Version | Players |
 | :--- | :--- | :--- |
-| **Racing**: ten twisty maps, answer by driving through the right gate | 6.5.0 | up to 8 |
-| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.5.0 | up to 8 |
-| **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.4.1 | up to 8 |
-| **Water Fight**: first person, two teams, four water guns, with questions in a safe bubble | 2.3.0 | up to 8 |
+| **Racing**: ten twisty maps, answer by driving through the right gate | 6.6.0 | up to 8 |
+| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.6.0 | up to 8 |
+| **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.5.0 | up to 8 |
+| **Water Fight**: first person, two teams, four water guns, with questions in a safe bubble | 2.4.0 | up to 8 |
 | **Fakers**: a museum mystery for the whole class, started by the teacher from PlayEDU | 2.1.0 | whole class |
 | **Save the Cake**: a tower defense for the whole class, started by the teacher from PlayEDU | 1.1.0 | whole class |
 | **Lantern Bay**: a calm fishing night for the whole class, started by the teacher from PlayEDU | 1.1.0 | whole class |

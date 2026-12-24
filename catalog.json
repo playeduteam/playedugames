@@ -5,7 +5,7 @@
     {
       "id": "racing",
       "name": "Racing",
-      "version": "6.5.0",
+      "version": "6.6.0",
       "hook": "Ten twisty tracks, from candy hills to the moon. Drift, jump and grab coins, then drive through the right answer for a huge boost.",
       "description": "Fast 3D racing on ten maps with their own weather, scenery and layout. Ramps, boost pads, items and coins, with classmates on the road. Each lane at a question gate is an answer.",
       "category": "racing",
@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
@@ -63,7 +63,7 @@
     {
       "id": "tag",
       "name": "Tag",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "hook": "Five kinds of tag on four maps. Steal the crown, pass the bomb, freeze or slime everyone. Right answers win coins and power-ups.",
       "description": "Crown Chase, Hot Potato, Freeze Tag, Slime Time and Coin Rush. Grind rails, double jump, bounce, warp and dash through four busy maps, and run to the pad with the right answer.",
       "category": "party",
@@ -92,7 +92,7 @@
     {
       "id": "water-fight",
       "name": "Water Fight",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "hook": "First-person water fight: two teams, four water guns. Soak everyone, grow giant flowers or race off with the ducks. Right answers power up your stream.",
       "description": "Soak Off, Flower Power and Duck Dash on three maps. Slide a finger to look around, hold Space to squirt, and aim help does the rest. Streaks earn a radar, Balloon Rain and the Mega Hose. Questions come while you are safe in a bubble.",
       "category": "party",
