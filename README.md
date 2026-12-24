@@ -1,15 +1,15 @@
 # PlayEDU Games
 
-Built games and CC0 assets for [PlayEDU](https://playedu.us), a classroom review platform. The site can load them from here through jsDelivr, always pinned to a commit or tag.
+Built games and CC0 assets for [PlayEDU](https://playedu.page), a classroom review platform. The site can load them from here through jsDelivr, always pinned to a commit or tag.
 
 ## Games
 
 | Game | Version | Players |
 | :--- | :--- | :--- |
-| **Racing**: ten twisty maps, answer by driving through the right gate | 6.2.0 | up to 8 |
-| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.2.1 | up to 8 |
-| **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.2.0 | up to 8 |
-| **Water Fight**: two teams, water guns and balloons, with questions in a safe bubble | 1.0.0 | up to 8 |
+| **Racing**: ten twisty maps, answer by driving through the right gate | 6.3.0 | up to 8 |
+| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.3.0 | up to 8 |
+| **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.3.0 | up to 8 |
+| **Water Fight**: first person, two teams, four water guns, with questions in a safe bubble | 2.0.0 | up to 8 |
 | **Fakers**: a museum mystery for the whole class, started by the teacher from PlayEDU | 2.0.1 | whole class |
 | **Save the Cake**: a tower defense for the whole class, started by the teacher from PlayEDU | 1.0.1 | whole class |
 | **Lantern Bay**: a calm fishing night for the whole class, started by the teacher from PlayEDU | 1.0.1 | whole class |
@@ -36,7 +36,7 @@ Then open `/games/racing/`. Alone, a game asks its built-in practice questions. 
 
 ## Rules for every game
 
-- Runs in an iframe with `sandbox="allow-scripts"`, without access to the site around it.
+- Runs in an iframe with `sandbox="allow-scripts allow-pointer-lock"`, without access to the site around it.
 - Never knows the right answer before the student has answered. The server gives every point.
 - No chat, ads or tracking.
 - Every asset is CC0 and listed in [ASSETS_LICENSES.md](ASSETS_LICENSES.md).
