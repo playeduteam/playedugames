@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 537 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 548 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -31,6 +31,17 @@ All 537 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fakers/previews/map.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/previews/museum.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/things.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/bay-small.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/bay.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/bits.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/boats.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/fish.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/hero.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/isles.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/leap.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/logo.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/luma.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `lantern-bay/previews/cover.jpg` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `save-the-cake/beach-small.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
 | `save-the-cake/beach.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
 | `save-the-cake/belly.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
