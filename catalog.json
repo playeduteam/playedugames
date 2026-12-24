@@ -189,6 +189,30 @@
       "performanceTier": "low",
       "orientation": "any",
       "inputs": ["keyboard", "touch", "mouse"]
+    },
+    {
+      "id": "bloom-battle",
+      "name": "Bloom Battle",
+      "version": "1.0.0",
+      "hook": "Teams grow their gardens over one flying island. Right answers are seeds, and the biggest garden wins.",
+      "description": "Plant tiles, water them to make them strong, or take over tiles of other teams. Claim beehives and fountains, wake the Sun Flower, and be on the right tile when the golden butterfly leaves.",
+      "category": "strategy",
+      "audience": ["competitive", "social"],
+      "playstyle": "versus",
+      "sessionFeel": "steady",
+      "contact": "none",
+      "questionPatterns": ["resource"],
+      "maxPlayers": 16,
+      "supportsBots": true,
+      "supportsGhosts": false,
+      "skillWeight": 0,
+      "difficulties": [{ "id": "normal", "label": "Normal", "multiplier": 1.0, "priorPar": 100, "priorSpread": 35, "maxPlausibleValue": 500 }],
+      "contentPacks": [],
+      "thumbnail": "/games/bloom-battle/thumb.png",
+      "entry": "/games/bloom-battle/index.html",
+      "performanceTier": "low",
+      "orientation": "any",
+      "inputs": ["keyboard", "touch", "mouse"]
     }
   ]
 }

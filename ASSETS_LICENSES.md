@@ -31,6 +31,15 @@ All 548 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fakers/previews/map.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/previews/museum.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/things.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/beds.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/bits.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/clouds.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/hero.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/island.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/kids.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/logo.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/previews/cover.jpg` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
+| `bloom-battle/things.webp` | Modelled and rendered by tools/bloom-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bay-small.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bay.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bits.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
