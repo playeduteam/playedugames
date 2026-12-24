@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.0.3",
+      "version": "3.1.0",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
@@ -63,7 +63,7 @@
     {
       "id": "tag",
       "name": "Tag",
-      "version": "2.0.3",
+      "version": "2.1.0",
       "hook": "Five kinds of tag on four maps. Steal the crown, pass the bomb, freeze or slime everyone. Right answers win coins and power-ups.",
       "description": "Crown Chase, Hot Potato, Freeze Tag, Slime Time and Coin Rush. Grind rails, double jump, bounce, warp and dash through four busy maps, and run to the pad with the right answer.",
       "category": "party",
