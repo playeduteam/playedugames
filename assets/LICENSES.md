@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 518 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -519,3 +519,6 @@ All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
+| `water-fight/previews/ducks.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `water-fight/previews/flowers.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `water-fight/previews/soak.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |

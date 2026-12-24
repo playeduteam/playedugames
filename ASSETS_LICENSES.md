@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 518 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -20,6 +20,17 @@ All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fps/Textures/colormap.png` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-high.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-low.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `fakers/cloth.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-0.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-1.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-2.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-3.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-4.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/museum-5.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/people.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/previews/map.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/previews/museum.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `fakers/things.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
@@ -508,3 +519,6 @@ All 504 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
+| `water-fight/previews/ducks.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `water-fight/previews/flowers.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
+| `water-fight/previews/soak.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
