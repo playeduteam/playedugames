@@ -92,7 +92,7 @@
     {
       "id": "fakers",
       "name": "Fakers",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "hook": "A sleepover in a museum, and some of the guests are living statues in disguise. Answer to do your night jobs, and find out who is faking.",
       "description": "A 2D game for the whole class. Guests answer questions at the exhibits, Fakers turn them to stone when nobody looks, and everyone talks and votes when a statue is found.",
       "category": "social",
