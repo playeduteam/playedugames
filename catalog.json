@@ -5,7 +5,7 @@
     {
       "id": "racing",
       "name": "Racing",
-      "version": "6.3.0",
+      "version": "6.4.0",
       "hook": "Ten twisty tracks, from candy hills to the moon. Drift, jump and grab coins, then drive through the right answer for a huge boost.",
       "description": "Fast 3D racing on ten maps with their own weather, scenery and layout. Ramps, boost pads, items and coins, with classmates on the road. Each lane at a question gate is an answer.",
       "category": "racing",
@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
@@ -63,7 +63,7 @@
     {
       "id": "tag",
       "name": "Tag",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "hook": "Five kinds of tag on four maps. Steal the crown, pass the bomb, freeze or slime everyone. Right answers win coins and power-ups.",
       "description": "Crown Chase, Hot Potato, Freeze Tag, Slime Time and Coin Rush. Grind rails, double jump, bounce, warp and dash through four busy maps, and run to the pad with the right answer.",
       "category": "party",
@@ -92,7 +92,7 @@
     {
       "id": "water-fight",
       "name": "Water Fight",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "hook": "First-person water fight: two teams, four water guns. Soak everyone, grow giant flowers or race off with the ducks. Right answers power up your stream.",
       "description": "Soak Off, Flower Power and Duck Dash on three maps. Slide a finger to look around, hold Space to squirt, and aim help does the rest. Streaks earn a radar, Balloon Rain and the Mega Hose. Questions come while you are safe in a bubble.",
       "category": "party",
@@ -121,7 +121,7 @@
     {
       "id": "fakers",
       "name": "Fakers",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "hook": "A sleepover in a museum, and some of the guests are living statues in disguise. Answer to do your night jobs, and find out who is faking.",
       "description": "A 2D game for the whole class. Guests answer questions at the exhibits, Fakers turn them to stone when nobody looks, and everyone talks and votes when a statue is found.",
       "category": "social",
@@ -145,7 +145,7 @@
     {
       "id": "save-the-cake",
       "name": "Save the Cake",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "hook": "Hungry Grumbles are coming for the birthday cake. Answer to build kitchen towers and throw pies, and feed them all before they reach it.",
       "description": "A tower defense for the whole class. Right answers earn coins and pies, everybody builds on the same map, and a boss comes at the end.",
       "category": "strategy",
@@ -169,7 +169,7 @@
     {
       "id": "lantern-bay",
       "name": "Lantern Bay",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "hook": "Sail a bay at night. Right answers are bait, every fish you catch lights a lantern, and lanterns lift the fog from new waters.",
       "description": "A calm fishing adventure for the whole class. Everybody sails the same bay, finds 24 kinds of fish, and helps free Luma the Moon Whale at the end.",
       "category": "strategy",
@@ -193,7 +193,7 @@
     {
       "id": "bloom-battle",
       "name": "Bloom Battle",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "hook": "Teams grow their gardens over one flying island. Right answers are seeds, and the biggest garden wins.",
       "description": "Plant tiles, water them to make them strong, or take over tiles of other teams. Claim beehives and fountains, wake the Sun Flower, and be on the right tile when the golden butterfly leaves.",
       "category": "strategy",

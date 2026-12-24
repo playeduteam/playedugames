@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 562 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 573 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -40,6 +40,17 @@ All 562 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fps/platform-large-grass.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-high.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
 | `fps/wall-low.glb` | https://github.com/KenneyNL/Starter-Kit-FPS | Kenney | CC0 1.0 Universal |
+| `kids/aria.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/chloe.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/kai.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/kick.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/leo.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/maya.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/miles.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/moves.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/ollie.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/pixel.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
+| `kids/zoe.glb` | Modelled and animated in Blender by scripts/blender/kids.py | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bay-small.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bay.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/bits.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
