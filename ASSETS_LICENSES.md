@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 518 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 537 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -31,6 +31,25 @@ All 518 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `fakers/previews/map.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/previews/museum.jpg` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
 | `fakers/things.webp` | Modelled and rendered by tools/fakers-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/beach-small.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/beach.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/belly.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/bits.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/cake.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/captain.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/grumbles.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/hero.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/kids.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/king.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/logo.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/madame.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/meadow-small.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/meadow.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/pie.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/previews/cover.jpg` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/towers.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/village-small.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
+| `save-the-cake/village.webp` | Modelled and rendered by tools/cake-art | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
