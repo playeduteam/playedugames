@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 573 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 580 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -62,6 +62,12 @@ All 573 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `lantern-bay/logo.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/luma.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/previews/cover.jpg` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-bend-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-bend.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-short-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-short.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-tall-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-tall.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
@@ -569,11 +575,12 @@ All 573 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `vendor/polyhaven/snow_nor.jpg` | https://polyhaven.com/ | Poly Haven | CC0 1.0 Universal |
 | `vendor/quaternius-ual/AnimationLibrary_Godot_Standard.bin` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
 | `vendor/quaternius-ual/character.gltf` | https://github.com/J-Ponzo/gltf-universal-animation-library | Quaternius | CC0 1.0 Universal |
-| `water-fight/models/bigsplash.glb` | Modelled in Blender by scripts/blender/water-guns.py | PlayEDU | CC0 1.0 Universal |
-| `water-fight/models/geyser.glb` | Modelled in Blender by scripts/blender/water-guns.py | PlayEDU | CC0 1.0 Universal |
-| `water-fight/models/gloves.glb` | Modelled in Blender by scripts/blender/water-guns.py | PlayEDU | CC0 1.0 Universal |
-| `water-fight/models/riptide.glb` | Modelled in Blender by scripts/blender/water-guns.py | PlayEDU | CC0 1.0 Universal |
-| `water-fight/models/squall.glb` | Modelled in Blender by scripts/blender/water-guns.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/bigsplash.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/geyser.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/gloves.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/props.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/riptide.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
+| `water-fight/models/squall.glb` | Modelled in Blender by scripts/blender/water-guns.py and props.py | PlayEDU | CC0 1.0 Universal |
 | `water-fight/previews/ducks.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `water-fight/previews/flowers.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `water-fight/previews/soak.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
