@@ -1,6 +1,6 @@
 # PlayEDU Games — Asset License Ledger (CC0 1.0 Only)
 
-All 580 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
+All 600 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 
 | Asset Path | Source | Author | License |
 | :--- | :--- | :--- | :--- |
@@ -62,12 +62,32 @@ All 580 bundled assets are CC0 1.0. Checked by `scripts/verify-licenses.mjs`.
 | `lantern-bay/logo.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/luma.webp` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
 | `lantern-bay/previews/cover.jpg` | Modelled and rendered by tools/bay-art | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-bend-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-bend.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-short-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-short.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-tall-fine.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
-| `nature/palm-tall.glb` | Modelled in Blender by scripts/blender/props.py | PlayEDU | CC0 1.0 Universal |
+| `nature/detailed-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/detailed.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-1.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-2.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-3.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-4.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-5.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-6.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-7.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fan-8.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fat-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/fat.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/oak-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/oak.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-bend-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-bend.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-short-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-short.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-tall-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/palm-tall.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-round-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-round.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-tall-a-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-tall-a.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-tall-b-fine.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
+| `nature/pine-tall-b.glb` | Modelled in Blender by scripts/blender/props.py and scenery.py | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/crown-summit.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/door-dash.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
 | `obstacle-race/previews/fruit-chute.jpg` | Rendered from the game by scripts/capture-previews.mjs | PlayEDU | CC0 1.0 Universal |
