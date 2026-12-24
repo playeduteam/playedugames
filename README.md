@@ -7,12 +7,12 @@ Built games and CC0 assets for [PlayEDU](https://playedu.us), a classroom review
 | Game | Version | Players |
 | :--- | :--- | :--- |
 | **Racing**: ten twisty maps, answer by driving through the right gate | 6.2.0 | up to 8 |
-| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.2.0 | up to 8 |
+| **Obstacle Race**: eight party rounds with doors, pads, bridges and tiles as answers | 3.2.1 | up to 8 |
 | **Tag**: five kinds of tag on four maps, with answer pads for power-ups | 2.2.0 | up to 8 |
 | **Water Fight**: two teams, water guns and balloons, with questions in a safe bubble | 1.0.0 | up to 8 |
 | **Fakers**: a museum mystery for the whole class, started by the teacher from PlayEDU | 2.0.1 | whole class |
-| **Save the Cake**: a tower defense for the whole class, started by the teacher from PlayEDU | 1.0.0 | whole class |
-| **Lantern Bay**: a calm fishing night for the whole class, started by the teacher from PlayEDU | 1.0.0 | whole class |
+| **Save the Cake**: a tower defense for the whole class, started by the teacher from PlayEDU | 1.0.1 | whole class |
+| **Lantern Bay**: a calm fishing night for the whole class, started by the teacher from PlayEDU | 1.0.1 | whole class |
 
 Bots fill empty seats. `catalog.json` lists what students can pick. The other folders in `games/` are unfinished and not in the catalog.
 

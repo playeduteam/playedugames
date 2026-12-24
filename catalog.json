@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
@@ -145,7 +145,7 @@
     {
       "id": "save-the-cake",
       "name": "Save the Cake",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "hook": "Hungry Grumbles are coming for the birthday cake. Answer to build kitchen towers and throw pies, and feed them all before they reach it.",
       "description": "A tower defense for the whole class. Right answers earn coins and pies, everybody builds on the same map, and a boss comes at the end.",
       "category": "strategy",
@@ -169,7 +169,7 @@
     {
       "id": "lantern-bay",
       "name": "Lantern Bay",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "hook": "Sail a bay at night. Right answers are bait, every fish you catch lights a lantern, and lanterns lift the fog from new waters.",
       "description": "A calm fishing adventure for the whole class. Everybody sails the same bay, finds 24 kinds of fish, and helps free Luma the Moon Whale at the end.",
       "category": "strategy",
