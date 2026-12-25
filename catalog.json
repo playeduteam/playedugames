@@ -65,7 +65,7 @@
       "name": "Water Fight",
       "version": "2.5.0",
       "hook": "First-person water fight: two teams, four water guns. Soak everyone, grow giant flowers or race off with the ducks. Right answers power up your stream.",
-      "description": "Soak Off, Flower Power and Duck Dash on three maps. Pick mouse or trackpad in the lobby. Choose Answer for power between fights or answer while respawning. Your bubble protects you while you read. A right answer refills your tank and powers up your shots for seven seconds.",
+      "description": "Choose mouse or trackpad in the lobby. Answer in a protective bubble between fights or while respawning. A right answer refills your tank and powers up your shots for seven seconds.",
       "category": "party",
       "audience": ["social", "competitive"],
       "playstyle": "versus",
