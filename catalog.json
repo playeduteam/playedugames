@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.7.1",
+      "version": "3.7.2",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
