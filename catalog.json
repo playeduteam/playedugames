@@ -5,7 +5,7 @@
     {
       "id": "racing",
       "name": "Racing",
-      "version": "6.7.0",
+      "version": "6.7.1",
       "hook": "Ten twisty tracks, from candy hills to the moon. Drift, jump and grab coins, then drive through the right answer for a huge boost.",
       "description": "Fast 3D racing on ten maps with their own weather, scenery and layout. Ramps, boost pads, items and coins, with classmates on the road. Each lane at a question gate is an answer.",
       "category": "racing",
@@ -34,7 +34,7 @@
     {
       "id": "obstacle-race",
       "name": "Obstacle Race",
-      "version": "3.7.0",
+      "version": "3.7.1",
       "hook": "Eight wobbly party rounds. Read the question, run through the right door, dodge giant fruit and race for the crown.",
       "description": "Eight 3D rounds: Door Dash, Wobble Way, Fruit Chute, Slime Climb, Crown Climb, Tile Match, Jump Club and Hex Drop. Doors, pads, bridges and tiles are the answers, and they wait until you have read them.",
       "category": "party",
@@ -63,7 +63,7 @@
     {
       "id": "water-fight",
       "name": "Water Fight",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "hook": "First-person water fight: two teams, four water guns. Soak everyone, grow giant flowers or race off with the ducks. Right answers power up your stream.",
       "description": "Choose mouse or trackpad in the lobby. Answer in a protective bubble between fights or while respawning. A right answer refills your tank and powers up your shots for seven seconds.",
       "category": "party",
